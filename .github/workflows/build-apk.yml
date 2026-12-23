@@ -42,4 +42,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp app/build/outputs/apk/debug/app-debug.apk DeviceMonitor-debug.apk
-          gh release create v1.1-debug DeviceMonitor-debug.apk --title "Device Monitor debug APK v1.1" --notes "Android 17 fix: widget RemoteViews, updated toolchain." || gh release upload v1.1-debug DeviceMonitor-debug.apk --clobber
+          gh release create v2.0-debug DeviceMonitor-debug.apk --title "Device Monitor debug APK v2.0" --notes "Pastel card design v2: 5 selectable designs, 6 color themes." || gh release upload v2.0-debug DeviceMonitor-debug.apk --clobber
